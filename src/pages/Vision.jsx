@@ -1,7 +1,8 @@
 import visionImage from "../assets/front-view-human-eye.jpg";
 import missionImage from "../assets/3d-rendering-arrow-hitting-target (2).jpg";
-import valuesImage from "../assets/colleagues-working-together-project.jpg";
+import valuesImage from "../assets/jpeg-optimizer_hands-holding-puzzle-business-problem-solving-concept.jpg";
 import visionHeaderImage from "../assets/physician-consulting-his-patient-clinic.jpg";
+import goalImage from "../assets/jpeg-optimizer_digital-increasing-bar-graph-with-businessman-hand-overlay.jpg";
 import { useNavigate } from "react-router-dom";
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
@@ -48,10 +49,10 @@ function Vision() {
 
           <div className="w-full flex flex-col items-center justify-center mx-auto">
             <div className="w-full h-full">
-              <h1 className="text-4xl font-bold uppercase mb-6">{t('homeMissionTitle')}</h1>
-              <p className="president-message">
-              {t('missionText')}
-              </p>
+              <h1 className="text-4xl font-bold uppercase mb-6">
+                {t("homeMissionTitle")}
+              </h1>
+              <p className="president-message">{t("missionText")}</p>
             </div>
           </div>
         </div>
@@ -61,10 +62,10 @@ function Vision() {
         <div className="grid lg:grid-cols-2 gap-10 border-b-2  max-w-[1315px] sm:py-20 p-3 sm:px-28">
           <div className="w-full flex flex-col items-center justify-center mx-auto">
             <div className="w-full h-full">
-              <h1 className=" text-4xl   font-bold uppercase mb-6">{t('homeVisionTitle')}</h1>
-              <p className="president-message">
-              {t('visionText')}
-              </p>
+              <h1 className=" text-4xl   font-bold uppercase mb-6">
+                {t("homeVisionTitle")}
+              </h1>
+              <p className="president-message">{t("visionText")}</p>
             </div>
           </div>
 
@@ -74,7 +75,7 @@ function Vision() {
         </div>
       </div>
 
-      <div className="flex justify-center">
+      {/* <div className="flex justify-center">
         <div className="grid lg:grid-cols-2 gap-10 border-b-2  max-w-[1315px] p-3 sm:py-20 sm:px-28">
           <div className="w-full">
             <img src={valuesImage} className="rounded-xl" alt="" />
@@ -115,6 +116,38 @@ function Vision() {
               {t('QualityText')}
               </p>
             </div>
+          </div>
+        </div>
+      </div> */}
+
+      <div className="flex justify-center">
+        <div className="grid lg:grid-cols-2 gap-10 border-b-2  max-w-[1315px] sm:py-20 p-3 sm:px-28">
+        <div className="w-full">
+            <img src={valuesImage} className="rounded-xl" alt="" />
+          </div>
+          <div className="w-full flex flex-col items-center justify-center mx-auto">
+            <div className="w-full h-full">
+              <h1 className=" text-4xl   font-bold uppercase mb-6">
+                {t("homeValuesTitle")}
+              </h1>
+              <p className="president-message">{t("valuesText")}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="flex justify-center">
+        <div className="grid lg:grid-cols-2 gap-10 border-b-2  max-w-[1315px] sm:py-20 p-3 sm:px-28">
+          <div className="w-full flex flex-col items-center justify-center mx-auto">
+            <div className="w-full h-full">
+              <h1 className=" text-4xl   font-bold uppercase mb-6">
+                {t("homeGoalTitle")}
+              </h1>
+              <p className="president-message">{t("goalText")}</p>
+            </div>
+          </div>
+          <div className="w-full">
+            <img src={goalImage} className="rounded-xl" alt="" />
           </div>
         </div>
       </div>

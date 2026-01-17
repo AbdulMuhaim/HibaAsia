@@ -16,20 +16,28 @@ import DrMurtaza from "../assets/HibaDoctors/13._Dr._Murtaza-removebg-preview.pn
 import DrJavedIqbal from "../assets/HibaDoctors/14._Dr._Javed_Iqbal-removebg-preview.png";
 import DrBahaIbrahim from "../assets/HibaDoctors/15._Dr._Baha_Ibrahim-removebg-preview.png";
 import DrFathimathuZuhra from "../assets/HibaDoctors/16._Dr._Fathimathu_Zuhra-removebg-preview.png";
-import DrAminaKhan from "../assets/HibaDoctors/17._Dr._Amina_Khan-removebg-preview.png";
-import DrKhaleel from "../assets/HibaDoctors/18._Dr._Khaleel-removebg-preview.png";
-import DrIramQadirReshi from "../assets/HibaDoctors/19._Dr._Iram_Qadir_Reshi-removebg-preview.png";
+import NoImageAlt from "../assets/HibaDoctors/17._Dr._Amina_Khan-removebg-preview.png";
+// import DrKhaleel from "../assets/HibaDoctors/18._Dr._Khaleel-removebg-preview.png";
+// import DrIramQadirReshi from "../assets/HibaDoctors/19._Dr._Iram_Qadir_Reshi-removebg-preview.png";
 import DrAbdirizak from "../assets/HibaDoctors/20._Dr._Abdirizak-removebg-preview.png";
 import DrKatherIbrahim from "../assets/HibaDoctors/21._Dr._Kather_Ibrahim-removebg-preview.png";
-import DrAbdullahBayazeed from "../assets/HibaDoctors/22._Dr._Abdullah_Bayazeed-removebg-preview.png";
-import DrAbdulAzeezalZahrani from "../assets/HibaDoctors/23._Dr._Abdul_Azeez_al_Zahrani-removebg-preview.png";
+// import DrAbdullahBayazeed from "../assets/HibaDoctors/22._Dr._Abdullah_Bayazeed-removebg-preview.png";
+// import DrAbdulAzeezalZahrani from "../assets/HibaDoctors/23._Dr._Abdul_Azeez_al_Zahrani-removebg-preview.png";
 import DrShahadBinMahfouz from "../assets/HibaDoctors/24._Dr._Shahad_Bin_Mahfouz-removebg-preview.png";
 import DrNoufQasem from "../assets/HibaDoctors/25._Dr._Nouf_Qasem-removebg-preview.png";
-import DrJensonJohn from "../assets/HibaDoctors/26._Dr._Jenson_John-removebg-preview.png";
+// import DrJensonJohn from "../assets/HibaDoctors/26._Dr._Jenson_John-removebg-preview.png";
 import DrLintuMol from "../assets/HibaDoctors/27._Dr._Lintu_Mol-removebg-preview.png";
-import DrMaryamAhmed from "../assets/HibaDoctors/28._Dr._Maryam_Ahmed-removebg-preview.png";
-import DrSamahObaid from "../assets/HibaDoctors/29._Dr._Samah_Obaid-removebg-preview.png"
+// import DrMaryamAhmed from "../assets/HibaDoctors/28._Dr._Maryam_Ahmed-removebg-preview.png";
+// import DrSamahObaid from "../assets/HibaDoctors/29._Dr._Samah_Obaid-removebg-preview.png"
 import DrElhamyFawzyMohamedAbed from "../assets/HibaDoctors/30._Dr._Elhamy_Fawzy_Mohamed_Abed-removebg-preview.png";
+import IramQadir from "../assets/HibaDoctors/Dr. Iram Qadir change photo.jpg";
+import Shereen from "../assets/HibaDoctors/Dr. Shereen Dental.jpg";
+import AminaKhan from "../assets/HibaDoctors/Dr. Amina Khan photo add.jpg";
+import SOUADSALAMA from "../assets/HibaDoctors/Dr.SOUAD SALAMA (Derma).jpg";
+import AYAABDELKADER from "../assets/HibaDoctors/Dr.AYA ABDEL KADER pediatric.jpg";
+import ZebaKhuddusBabu from "../assets/HibaDoctors/Dr. Zeba Khuddus Babu ortho.jpg";
+import GazwahMostafa from "../assets/HibaDoctors/Dr. Gazwah Mostafa family medicine.jpg";
+
 
 
 
@@ -51,8 +59,18 @@ function DoctorsList() {
         },
         { name: "Hanaa Hussein Omara", image: DrHanaOmara, department: "Dermatology" },
         {
+          name: "Souad Salama",
+          image: SOUADSALAMA,
+          department: "Dermatology",
+        },
+        {
           name: "Muhammed Anwar",
           image: DrMohammedAnwar,
+          department: "Pediatrics",
+        },
+        {
+          name: "Aya Abdel Kader",
+          image: AYAABDELKADER,
           department: "Pediatrics",
         },
         {
@@ -62,11 +80,7 @@ function DoctorsList() {
         },
         { name: "Majed Mouris", image: DrMajedMouris, department: "Surgeon" },
         { name: "Samad Moideen", image: DrSamad, department: "Orthopedics" },
-        {
-          name: "Abdullah Bayazeed",
-          image: DrAbdullahBayazeed,
-          department: "Orthodontics",
-        },
+        { name: "Zeba Khuddus Babu", image: ZebaKhuddusBabu, department: "Orthodontist" },
         { name: "Mohammed Ramadan Ahmad", image: DrRamadan, department: "Urology" },
         { name: "Taha Abouelenin", image: DrTaha, department: "Ophthalmology" },
         { name: "Mahmoud Shahin", image: DrShahin, department: "ENT Specialist" },
@@ -77,21 +91,31 @@ function DoctorsList() {
           image: DrElhamyFawzyMohamedAbed,
           department: "Dentist",
         },
-        {
-          name: "Abdul Aziz AlZahrani",
-          image: DrAbdulAzeezalZahrani,
-          department: "Dentist",
-        },
+        // {
+        //   name: "Abdul Aziz AlZahrani",
+        //   image: DrAbdulAzeezalZahrani,
+        //   department: "Dentist",
+        // },
         {
           name: "Shahad Bin Mehfouz",
           image: DrShahadBinMahfouz,
           department: "Dentist",
         },
+        {
+          name: "Shereen",
+          image: Shereen,
+          department: "Dentist",
+        },
         { name: "Nouf Qasem Mohammed", image: DrNoufQasem, department: "Dentist" },
-        { name: "Jenson John", image: DrJensonJohn, department: "Dentist" },
+        // { name: "Jenson John", image: DrJensonJohn, department: "Dentist" },
         { name: "Lintu Mol", image: DrLintuMol, department: "Dentist" },
-        { name: "Maryam Ahmed", image: DrMaryamAhmed, department: "Dentist" },
-        { name: "Samah Obaid", image: DrSamahObaid, department: "Dentist" },
+        // { name: "Maryam Ahmed", image: DrMaryamAhmed, department: "Dentist" },
+        // { name: "Samah Obaid", image: DrSamahObaid, department: "Dentist" },
+        {
+          name: "Gazwah Mostafa",
+          image: GazwahMostafa,
+          department: "Family Medicine",
+        },
         {
           name: "Murtaza Bakhsh",
           image: DrMurtaza,
@@ -119,13 +143,13 @@ function DoctorsList() {
         },
         {
           name: "Amina Khan Shafi",
-          image: DrAminaKhan,
+          image: AminaKhan,
           department: "General Physician",
         },
-        { name: "Khaleel", image: DrKhaleel, department: "General Physician" },
+        // { name: "Khaleel", image: DrKhaleel, department: "General Physician" },
         {
           name: "Iram Qadir Reshi",
-          image: DrIramQadirReshi,
+          image: IramQadir,
           department: "General Physician",
         },
         {
@@ -133,7 +157,6 @@ function DoctorsList() {
           image: DrKatherIbrahim,
           department: "General Physician",
         },
-
       ];
 
 

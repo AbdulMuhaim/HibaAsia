@@ -227,7 +227,7 @@ function Contact() {
                   <CiMail className="w-10 h-10 mx-4" />
                   <div>
                     <strong className="block text-lg">{t("Email")}</strong>
-                    <p>info@hibaasia.care</p>
+                    <p>info@afiagulf.care</p>
                   </div>
                 </div>
               </div>

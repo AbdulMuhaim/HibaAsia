@@ -27,13 +27,16 @@ const resources = {
       "mobile": "Call Us Now",
       "hospitalImageTitle":"Your Trusted Healthcare Partner",
       "hospitalImageDescription": "At Hiba Asia Polyclinics, we are committed to working with our patients to continually improve care and thus play an integral role in empowering patients, their families and communities to take charge of their health and wellness by delivering seamless, person-centered and preventive healthcare. Hiba Asia Healthcare is a group of polyclinics that provide comprehensive healthcare services to the community. The mission of Hiba Asia Healthcare is to provide high-quality, affordable, and accessible healthcare to all.",
-      "homeVisionText": "Our mission is to continually improve the health of the communities by discovering",
-      "homeMissionText": "We believe that a large part of our patients treatment lies in our personal",
+      "homeVisionText": "To protect the healthy and cure the sick aligns with the mission to ensure the happiness of",
+      "homeMissionText": "Our mission is simple yet very powerful. We want to provide high-quality and",
       "homeValuesText": "Patient-Centricity, Collaboration, Innovation, Integrity, Quality",
+      "valuesText": "We are guided by compassion, integrity, respect, and excellence, We value collaboration, accountability, and innovation to ensure the highest quality of care. We honor diversity, foster trust, and prioritize patient well-being-delivering healthcare that heals",
       "homeVisionTitle": "Our Vision",
-      "visionText": "By following the standards of Vision 2030, we aspire to be one of the best providers of medical services in the Kingdom of Saudi Arabia.",
+      "visionText": "To protect the healthy and cure the sick aligns with the mission to ensure the happiness of every patient who walks through our doors. With these guiding principles, we strive to provide comprehensive and personalized medical care, supported by the latest technology and a dedicated professional team.",
+      "homeGoalTitle": "Our Goal",
+      "goalText": "To provide high-quality, patient-centered care that respects the dignity and individual needs of every patient.",
       "homeMissionTitle": "Our Mission",
-      "missionText": "Our mission is to continually improve the health of the communities by discovering and delivering compassionate and quality healthcare services through a team of dedicated and highly qualified professionals.",
+      "missionText": "Our mission is simple yet very powerful. We want to provide high-quality and affordable health care in Saudi Arabia. We believe that everyone should have access to the best and most affordable healthcare for all communities, regardless of their background. Our experts and top doctors from all countries, along with efficient staff, are doing everything possible to provide the best care",
       "homeValuesTitle": "Our Values",
       "readMoreButton": "Read More",
       "cardsTitle": "What We Do",
@@ -377,6 +380,145 @@ const resources = {
         "Hiba Asia Medical Center Al-Wazeeriyah": "Hiba Asia Medical Center Al-Wazeeriyah",
         "Hiba Asia Medical Center Al-Sanabel": "Hiba Asia Medical Center Al-Sanabel",
         "Afia Al-Khaleej Medical Center": "Afia Al-Khaleej Medical Center",
+        "Other Business": "Other Business",
+        "Al Hannawi Hardwares": "Al Hannawi Hardwares",
+        "Al Hannawi Trading For Food, Non Food & Cleaning Material (Wholesale)":"Al Hannawi Trading For Food, Non Food & Cleaning Material (Wholesale)",
+        "Al Hannawi Manufacturing Unit": "Al Hannawi Manufacturing Unit",
+        "Hannawi Ladies Dress Shop": "Hannawi Ladies Dress Shop",
+        "Hannawi Thobes": "Hannawi Thobes",
+        "All Category": "All Category",
+        "Categories": "Categories",
+        "All Branches": "All Branches",
+        "HEALTH PACKAGES": "HEALTH PACKAGES",
+        "CHILD HEALTH PACKAGES": "CHILD HEALTH PACKAGES",
+        "WOMEN'S PACKAGES": "WOMEN'S PACKAGES",
+        "DENTAL OFFERS": "DENTAL OFFERS",
+        "DERMATOLOGY & COSMETOLOGY OFFERS": "DERMATOLOGY & COSMETOLOGY OFFERS",
+        "VITAMIN PACKAGES": "VITAMIN PACKAGES",
+        // "welcome": "INSPIRING BETTER HEALTH",
+        // "welcomeDescription": "Discover a new standard of healthcare excellence at Hiba Asia. We combine advanced medical technology with compassionate care to ensure the best possible outcomes for our patients.",
+        // "bookAppointment": "Book an Appointment",
+        // "service1": "Examination",
+        // "service2": "Prescription",
+        // "service3": "Cardiogram",
+        // "service4": "Blood Pressure",
+        // "button_english": "English",
+        // "button_arabic": "العربية",
+        // "Home": "Home",
+        
+        // Health Checkup Page Translations
+          // "Categories": "Categories",
+          // "All Category": "All Category",
+          // "Branches": "Branches",
+          // "All Branches": "All Branches",
+          "Al-Wazeeriyah": "Al-Wazeeriyah",
+          "Al-Sanabel": "Al-Sanabel",
+          "Al-Zahra": "Al-Zahra",
+          "Book Now": "Book Now",
+          
+          // Categories
+          // "HEALTH PACKAGES": "HEALTH PACKAGES",
+          // "CHILD HEALTH PACKAGES": "CHILD HEALTH PACKAGES",
+          "WOMENS PACKAGES": "WOMEN'S PACKAGES",
+          // "DENTAL OFFERS": "DENTAL OFFERS",
+          "DERMATOLOGY & COSMATOLOGY OFFERS": "DERMATOLOGY & COSMETOLOGY OFFERS",
+          // "VITAMIN PACKAGES": "VITAMIN PACKAGES",
+          
+          // Health Packages
+          "Diabetes Package": "Diabetes Package",
+          "diabetes_desc": "Includes tests for diabetes and related conditions (RBS/FBS, HbA1c, Creatinine, Cholesterol, Triglycerides).",
+          "Digestive System Package": "Digestive System Package",
+          "digestive_desc": "Comprehensive evaluation of digestive health, including tests for liver function, kidney function, and gastrointestinal markers (H.Pylori in Stool, Stool analysis, CBC).",
+          "Comprehensive Liver Package": "Comprehensive Liver Package",
+          "liver_desc": "Detailed assessment of liver health, including tests for liver enzymes, and other key indicators (Globulin Test, Total Protein, Albumin, Total Bilirubin, Direct Bilirubin, AST, ALT, ALP).",
+          "Thyroid Package": "Thyroid Package",
+          "thyroid_desc": "Evaluation of thyroid function, including TSH, T3, and T4 tests to diagnose and monitor thyroid disorders (T3, T4, TSH).",
+          
+          // Child Health Packages
+          "Anemic Children": "Anemic Children",
+          "anemic_desc": "Comprehensive screening and supplements to improve iron levels and prevent fatigue.",
+          "Child Health": "Child Health",
+          "child_desc": "Essential check-up covering growth, immunity, and overall wellness for children.",
+          "Children Obesity": "Children Obesity",
+          "obesity_desc": "Personalized assessment and guidance for healthy weight management in kids.",
+          "Diabetic Family Child": "Diabetic Family Child",
+          "diabetic_child_desc": "Early screening and prevention plan for children with a family history of diabetes.",
+          "Growth Delay": "Growth Delay",
+          "growth_desc": "Specialized evaluation and support to address delayed growth and development.",
+          "Underweight Children": "Underweight Children",
+          "underweight_desc": "Tailored nutrition and health plan to promote healthy weight gain in children.",
+          
+          // Women's Packages
+          "Gyne Follow-Up Package": "Gyne Follow-Up Package",
+          "gyne_desc": "Comprehensive follow-up care for gynecological health, including tests for hormonal balance, ultrasound, and consultation (CBC, RBS, Urine Analysis, Blood Group).",
+          "Hair Fall Package": "Hair Fall Package",
+          "hairfall_desc": "Specialized evaluation and treatment plan for hair fall, including blood tests for nutrient deficiencies and scalp analysis. (Ferritin, CBC, Vitamin D, Vitamin B12, Zinc)",
+          "Roaccutane Package": "Roaccutane Package",
+          "roaccutane_desc": "Complete care for acne treatment, including liver function tests, lipid profile, and monitoring for Roaccutane therapy (CBC, Createnine, Urea, SGPT, SGOT, Cholesterol, Triglycerides).",
+          
+          // Dental Offers
+          "Cleaning & Polishing": "Cleaning & Polishing",
+          "cleaning_desc": "Professional teeth cleaning and polishing to remove plaque, tartar, and stains for a brighter smile.",
+          "Treatment Plan + Panorama Xray, + Cephalometric Xray": "Treatment Plan + Panorama Xray, + Cephalometric Xray",
+          "xray_desc": "Comprehensive dental treatment plan including panoramic and cephalometric X-rays for accurate diagnosis and planning.",
+          "Orthodontics": "Orthodontics",
+          "orthodontics_desc": "Customized orthodontic treatment to straighten teeth and improve bite alignment using braces or aligners.",
+          "Root Canal Treatment Anterior": "Root Canal Treatment Anterior",
+          "rootcanal_desc": "Root canal treatment for front teeth to remove infected pulp and restore tooth function.",
+          "Root Canal Treatment Posterior": "Root Canal Treatment Posterior",
+          "rootcanal2_desc": "Root canal treatment for back teeth to address infections and preserve natural teeth.",
+          "1 unit Porcelain": "1 unit Porcelain",
+          "porcelain_desc": "Single porcelain crown for a durable and aesthetically pleasing restoration of damaged teeth.",
+          "Root Canal Treatment with Porcelain Anterior": "Root Canal Treatment with Porcelain Anterior",
+          "porcelain2_desc": "Root canal treatment for front teeth followed by a porcelain crown for enhanced strength and appearance.",
+          "Root Canal Treatment with Porcelain Posterior": "Root Canal Treatment with Porcelain Posterior",
+          "porcelain3_desc": "Root canal treatment for back teeth combined with a porcelain crown for long-lasting results.",
+          "1 unit Zircon": "1 unit Zircon",
+          "zircon_desc": "Single zirconia crown for superior durability and a natural-looking tooth replacement.",
+          "Root Canal Treatment with Zircon Anterior": "Root Canal Treatment with Zircon Anterior",
+          "zircon_root_desc": "Root canal treatment for front teeth followed by a zirconia crown for exceptional strength and aesthetics.",
+          
+          // Dermatology & Cosmetology Offers
+          "Botox for gummy smile or nose": "Botox for gummy smile or nose",
+          "botox_smile_desc": "Targeted Botox injections to reduce a gummy smile or reshape the nose for a more balanced facial appearance.",
+          "Botox for face or around the eyes + eyebrow bleaching": "Botox for face or around the eyes + eyebrow bleaching",
+          "botox_eyes_desc": "Botox treatment to smooth fine lines and wrinkles on the face or around the eyes, combined with eyebrow bleaching for a refreshed look.",
+          "Botox for sweating": "Botox for sweating",
+          "botox_sweat_desc": "Medical-grade Botox injections to reduce excessive sweating (hyperhidrosis) in targeted areas for long-lasting results.",
+          "Cold Peeling": "Cold Peeling",
+          "peeling_desc": "A gentle and non-invasive skin rejuvenation treatment that exfoliates dead skin cells, refines pores, and improves skin texture without irritation. Ideal for sensitive skin types.",
+          "Lip Lightening or Eyebrow Bleaching": "Lip Lightening or Eyebrow Bleaching",
+          "lip_desc": "A safe and effective treatment to lighten lip pigmentation or bleach eyebrows for a natural, refreshed look. Ideal for enhancing facial features and achieving an even skin tone.",
+          "Face & Eyebrow Bleaching": "Face & Eyebrow Bleaching",
+          "face_eyebrow_desc": "A specialized treatment to lighten facial pigmentation and enhance eyebrow color for a more radiant appearance. Perfect for achieving a brighter complexion and well-defined brows.",
+          "Face & Eyebrow Bleaching + Deep Skin Cleansing": "Face & Eyebrow Bleaching + Deep Skin Cleansing",
+          "face_cleansing_desc": "A comprehensive treatment that combines face and eyebrow bleaching with deep skin cleansing to remove impurities, brighten the complexion, and enhance overall skin health. Ideal for a refreshed and rejuvenated look.",
+          "Face & Eyebrow Bleaching + Deep Skin Cleansing + Carbon Laser": "Face & Eyebrow Bleaching + Deep Skin Cleansing + Carbon Laser",
+          "carbon_laser_desc": "A complete skincare package that includes face and eyebrow bleaching, deep skin cleansing, and carbon laser treatment for a thorough cleanse, brightened complexion, and improved skin texture. Perfect for achieving a radiant and youthful appearance.",
+          "Scar cutting session with classic plasma With dermapen": "Scar cutting session with classic plasma With dermapen",
+          "scar_desc": "A specialized treatment that combines scar cutting with classic plasma therapy using a dermapen for effective scar reduction and skin rejuvenation. Ideal for improving skin texture and minimizing the appearance of scars.",
+          "Fractional session for face": "Fractional session for face",
+          "fractional_desc": "A fractional laser treatment designed to improve skin texture, reduce wrinkles, and promote collagen production for a more youthful appearance. Ideal for addressing fine lines and uneven skin tone.",
+          "Fractional session for face + plasma": "Fractional session for face + plasma",
+          "fractional_plasma_desc": "A combination treatment that includes fractional laser therapy and plasma application for enhanced skin rejuvenation, improved texture, and reduced signs of aging. Perfect for achieving a smoother and more radiant complexion.",
+          "Plasma session for hair + 3 mesotherapy for hair": "Plasma session for hair + 3 mesotherapy for hair",
+          "plasma_hair_desc": "A specialized treatment that combines plasma therapy for hair rejuvenation with three mesotherapy sessions to promote hair growth and improve scalp health. Ideal for addressing hair thinning and promoting fuller, healthier hair.",
+          "Face, Armpit or bikini laser session with touch-ups": "Face, Armpit or bikini laser session with touch-ups",
+          "laser_session_desc": "A laser hair removal session for the face, armpits, or bikini area, including touch-ups for optimal results. Ideal for achieving smooth and hair-free skin.",
+          "Full body laser session with touch-ups and free deep skin cleansing": "Full body laser session with touch-ups and free deep skin cleansing",
+          "full_body_desc": "A comprehensive laser hair removal session for the entire body, including touch-ups and a complimentary deep skin cleansing treatment. Perfect for achieving smooth skin all over.",
+          "5 full body laser session with touch-ups + face & eyebrow bleaching + deep skin cleansing": "5 full body laser session with touch-ups + face & eyebrow bleaching + deep skin cleansing",
+          "five_session_desc": "A package that includes five full body laser hair removal sessions with touch-ups, along with face and eyebrow bleaching and deep skin cleansing for a complete skincare experience. Ideal for achieving smooth skin and a refreshed appearance.",
+          "Classic plasma injection session for face or hair with Dermapen": "Classic plasma injection session for face or hair with Dermapen",
+          "plasma_injection_desc": "A rejuvenating treatment that combines classic plasma injections for the face or hair with dermapen therapy for enhanced results. Ideal for improving skin texture and promoting hair growth.",
+          
+          // Vitamin Packages
+          "Vitamin D + Vitamin B12": "Vitamin D + Vitamin B12",
+          "vitamin_db12_desc": "Boosts energy, immunity, and bone health with essential Vitamin D & B12.",
+          "Vitamin D": "Vitamin D",
+          "vitamin_d_desc": "Supports strong bones, immunity, and mood with Vitamin D.",
+          "Vitamin B12": "Vitamin B12",
+          "vitamin_b12_desc": "Enhances energy, brain function, and red blood cell production."
 
 
 
@@ -408,13 +550,16 @@ const resources = {
       "mobile": "تكلم معنا",
       "hospitalImageTitle": "شريكك الموثوق في الرعاية الصحية",
       "hospitalImageDescription": "في عيادات هبة آسيا، نحن ملتزمون بالعمل مع مرضانا لتحسين الرعاية بشكل مستمر وبالتالي لعب دور أساسي في تمكين المرضى وأسرهم ومجتمعاتهم من تولي مسؤولية صحتهم وعافيتهم من خلال تقديم رعاية صحية وقائية سلسة تتمحور حول الشخص. هبة آسيا للرعاية الصحية هي مجموعة من العيادات الشاملة التي تقدم خدمات رعاية صحية شاملة للمجتمع. تتمثل مهمة هبة آسيا للرعاية الصحية في توفير رعاية صحية عالية الجودة وبأسعار معقولة ويمكن الوصول إليها للجميع.",
-      "homeVisionText": "مهمتنا هي التحسين المستمر لصحة المجتمعات من خلال الاكتشاف",
-      "homeMissionText": "نحن نؤمن بأن جزءًا كبيرًا من علاج مرضانا يكمن في علاجنا الشخصي",
+      "homeVisionText": "إن حماية الأصحاء وعلاج المرضى يتماشى مع المهمة المتمثلة في ضمان سعادة الناس",
+      "homeMissionText": "مهمتنا بسيطة لكنها قوية جدًا. نريد تقديم منتجات عالية الجودة",
       "homeValuesText": "التركيز على المريض والتعاون والابتكار والنزاهة والجودة",
+      "valuesText": "نسترشد بالتعاطف والنزاهة والاحترام والتميز، ونقدر التعاون والمساءلة والابتكار لضمان أعلى مستويات الجودة في الرعاية. نحترم التنوع، ونعزز الثقة، ونعطي الأولوية لرفاهية المرضى - تقديم رعاية صحية شفاء",
       "homeVisionTitle": "رؤيتنا",
-      "visionText": "من خلال اتباع معايير رؤية 2030، نطمح أن نكون أحد أفضل مقدمي الخدمات الطبية في المملكة العربية السعودية.",
+      "visionText": "حماية الأصحاء وشفاء المرضى تتماشى مع رسالتنا في ضمان سعادة كل مريض يراجعنا. انطلاقًا من هذه المبادئ التوجيهية، نسعى جاهدين لتقديم رعاية طبية شاملة وشخصية، مدعومة بأحدث التقنيات وفريق عمل متخصص",
+      "homeGoalTitle": "الأهداف",
+      "goalText": "تقديم رعاية صحية عالية الجودة، تُعنى بالمريض، وتحترم كرامته واحتياجاته الفردية",
       "homeMissionTitle": " مهمتن",
-      "missionText": "مهمتنا هي التحسين المستمر لصحة المجتمعات من خلال اكتشاف وتقديم خدمات الرعاية الصحية الرحيمة وعالية الجودة من خلال فريق من المهنيين المتفانين والمؤهلين تأهيلا عاليا.",
+      "missionText": "رسالتنا بسيطة لكنها قوية للغاية. نهدف إلى تقديم رعاية صحية عالية الجودة وبأسعار معقولة في المملكة العربية السعودية. نؤمن بأن الجميع يستحقون الحصول على أفضل رعاية صحية بأسعار معقولة لجميع المجتمعات، بغض النظر عن خلفياتهم. يبذل خبراؤنا وأطباؤنا المتميزون من جميع أنحاء العالم، إلى جانب فريق عمل كفء، قصارى جهدهم لتقديم أفضل رعاية",
       "homeValuesTitle": "قيمنا",
       "readMoreButton": "اقرأ أكثر",
       "cardsTitle": "الذي نفعله",
@@ -759,6 +904,149 @@ const resources = {
        "Hiba Asia Medical Center Al-Wazeeriyah": "مركز هبة اسيا الطبي الوزيرية",
        "Hiba Asia Medical Center Al-Sanabel": "مركز هبة آسيا الطبي السنابل",
        "Afia Al-Khaleej Medical Center": "مركز عافية الخليج الطبي",
+       "Other Business": "أعمال أخرى",
+       "Al Hannawi Hardwares": "الحناوي للأدوات الحديدية",
+       "Al Hannawi Trading For Food, Non Food & Cleaning Material (Wholesale)": "الحناوي للتجارة للمواد الغذائية وغير الغذائية ومواد التنظيف (جملة)",
+       "Al Hannawi Manufacturing Unit": "وحدة تصنيع الحناوي",
+       "Hannawi Ladies Dress Shop": "محل حناوي للملابس النسائية",
+       "Hannawi Thobes": "أثواب حناوي",
+       "All Category": "جميع الفئات",
+       "Categories": "الفئات",
+       "All Branches": "جميع الفروع",
+       "HEALTH PACKAGES": "باقات الصحة",
+       "CHILD HEALTH PACKAGES": "باقات صحة الطفل",
+       "WOMEN'S PACKAGES": "باقات النساء",
+       "DENTAL OFFERS": "عروض طب الأسنان",
+       "DERMATOLOGY & COSMETOLOGY OFFERS": "عروض الأمراض الجلدية والتجميل",
+       "VITAMIN PACKAGES": "عبوات الفيتامينات",
+
+
+      //  "welcome": "إلهام صحة أفضل",
+      //  "welcomeDescription": "اكتشف معيارًا جديدًا للتميز في الرعاية الصحية في هبة آسيا. نحن نجمع بين التكنولوجيا الطبية المتقدمة والرعاية الرحيمة لضمان أفضل النتائج الممكنة لمرضانا.",
+      //  "bookAppointment": "حجز موعد",
+      //  "service1": "فحص",
+      //  "service2": "روشتة",
+      //  "service3": "تخطيط القلب",
+      //  "service4": "ضغط الدم",
+      //  "button_english": "English",
+      //  "button_arabic": "العربية",
+      //  "Home": "الرئيسية",
+       
+       // Health Checkup Page Translations
+        //  "Categories": "الفئات",
+        //  "All Category": "كل الفئات",
+        //  "Branches": "الفروع",
+        //  "All Branches": "كل الفروع",
+         "Al-Wazeeriyah": "الوزيرية",
+         "Al-Sanabel": "السنابل",
+         "Al-Zahra": "الزهراء",
+         "Book Now": "احجز الآن",
+         
+         // Categories
+        //  "HEALTH PACKAGES": "الباقات الصحية",
+        //  "CHILD HEALTH PACKAGES": "باقات صحة الطفل",
+         "WOMENS PACKAGES": "باقات النساء",
+        //  "DENTAL OFFERS": "عروض طب الأسنان",
+         "DERMATOLOGY & COSMATOLOGY OFFERS": "عروض الأمراض الجلدية والتجميل",
+        //  "VITAMIN PACKAGES": "باقات الفيتامينات",
+         
+         // Health Packages
+         "Diabetes Package": "باقة السكري",
+         "diabetes_desc": "يشمل اختبارات للسكري والحالات المرتبطة به (سكر عشوائي/صائم، الهيموجلوبين السكري، الكرياتينين، الكوليسترول، الدهون الثلاثية).",
+         "Digestive System Package": "باقة الجهاز الهضمي",
+         "digestive_desc": "تقييم شامل لصحة الجهاز الهضمي، بما في ذلك اختبارات وظائف الكبد والكلى وعلامات الجهاز الهضمي (جرثومة المعدة في البراز، تحليل البراز، صورة دم كاملة).",
+         "Comprehensive Liver Package": "باقة الكبد الشاملة",
+         "liver_desc": "تقييم مفصل لصحة الكبد، بما في ذلك اختبارات إنزيمات الكبد ومؤشرات رئيسية أخرى (اختبار الجلوبيولين، البروتين الكلي، الألبومين، البيليروبين الكلي، البيليروبين المباشر، AST، ALT، ALP).",
+         "Thyroid Package": "باقة الغدة الدرقية",
+         "thyroid_desc": "تقييم وظيفة الغدة الدرقية، بما في ذلك اختبارات TSH وT3 وT4 لتشخيص ومتابعة اضطرابات الغدة الدرقية.",
+         
+         // Child Health Packages
+         "Anemic Children": "الأطفال المصابون بفقر الدم",
+         "anemic_desc": "فحوصات شاملة ومكملات لتحسين مستويات الحديد ومنع التعب.",
+         "Child Health": "صحة الطفل",
+         "child_desc": "فحص أساسي يشمل النمو، المناعة، والصحة العامة للأطفال.",
+         "Children Obesity": "سمنة الأطفال",
+         "obesity_desc": "تقييم وإرشادات مخصصة لإدارة الوزن الصحي للأطفال.",
+         "Diabetic Family Child": "طفل عائلة مصابة بالسكري",
+         "diabetic_child_desc": "فحص مبكر وخطة وقاية للأطفال الذين لديهم تاريخ عائلي من مرض السكري.",
+         "Growth Delay": "تأخر النمو",
+         "growth_desc": "تقييم متخصص ودعم لمعالجة تأخر النمو والتطور.",
+         "Underweight Children": "الأطفال ناقصو الوزن",
+         "underweight_desc": "خطة تغذية وصحية مخصصة لتعزيز زيادة الوزن الصحية عند الأطفال.",
+         
+         // Women's Packages
+         "Gyne Follow-Up Package": "باقة متابعة النساء",
+         "gyne_desc": "رعاية متابعة شاملة لصحة النساء، بما في ذلك اختبارات التوازن الهرموني، الموجات فوق الصوتية، والاستشارة.",
+         "Hair Fall Package": "باقة تساقط الشعر",
+         "hairfall_desc": "تقييم متخصص وخطة علاج لتساقط الشعر، بما في ذلك اختبارات الدم لنقص المغذيات وتحليل فروة الرأس.",
+         "Roaccutane Package": "باقة روأكيوتين",
+         "roaccutane_desc": "رعاية كاملة لعلاج حب الشباب، بما في ذلك اختبارات وظائف الكبد، ملف الدهون، والمراقبة لعلاج الروأكيوتين.",
+         
+         // Dental Offers
+         "Cleaning & Polishing": "تنظيف وتلميع الأسنان",
+         "cleaning_desc": "تنظيف وتلميع احترافي للأسنان لإزالة البلاك والجير والبقع للحصول على ابتسامة أكثر إشراقًا.",
+         "Treatment Plan + Panorama Xray, + Cephalometric Xray": "خطة علاج + أشعة بانوراما + أشعة رأسي",
+         "xray_desc": "خطة علاج أسنان شاملة تشمل أشعة بانورامية ورأسية للتشخيص الدقيق والتخطيط.",
+        //  "Orthodontics": "تقويم الأسنان",
+         "orthodontics_desc": "علاج تقويم أسنان مخصص لتصحيح الأسنان وتحسين محاذاة العضة باستخدام تقويم أو محاذي.",
+         "Root Canal Treatment Anterior": "علاج قناة الجذر للأسنان الأمامية",
+         "rootcanal_desc": "علاج قناة الجذر للأسنان الأمامية لإزالة اللب المصاب واستعادة وظيفة السن.",
+         "Root Canal Treatment Posterior": "علاج قناة الجذر للأسنان الخلفية",
+         "rootcanal2_desc": "علاج قناة الجذر للأسنان الخلفية لمعالجة الالتهابات والحفاظ على الأسنان الطبيعية.",
+         "1 unit Porcelain": "وحدة بورسلين واحدة",
+         "porcelain_desc": "تاج بورسلين واحد لترميم متين وجمالي للأسنان التالفة.",
+         "Root Canal Treatment with Porcelain Anterior": "علاج قناة الجذر مع بورسلين للأسنان الأمامية",
+         "porcelain2_desc": "علاج قناة الجذر للأسنان الأمامية متبوعًا بتاج بورسلين لقوة ومظهر محسن.",
+         "Root Canal Treatment with Porcelain Posterior": "علاج قناة الجذر مع بورسلين للأسنان الخلفية",
+         "porcelain3_desc": "علاج قناة الجذر للأسنان الخلفية مع تاج بورسلين لنتائج طويلة الأمد.",
+         "1 unit Zircon": "وحدة زركون واحدة",
+         "zircon_desc": "تاج زركونيا واحد لمتانة فائقة واستبدال سني ذو مظهر طبيعي.",
+         "Root Canal Treatment with Zircon Anterior": "علاج قناة الجذر مع زركون للأسنان الأمامية",
+         "zircon_root_desc": "علاج قناة الجذر للأسنان الأمامية متبوعًا بتاج زركونيا لقوة وجمالية استثنائية.",
+         
+         // Dermatology & Cosmetology Offers
+         "Botox for gummy smile or nose": "بوتوكس للابتسامة اللثوية أو الأنف",
+         "botox_smile_desc": "حقن بوتوكس مستهدفة لتقليل الابتسامة اللثوية أو إعادة تشكيل الأنف لمظهر وجه أكثر توازنًا.",
+         "Botox for face or around the eyes + eyebrow bleaching": "بوتوكس للوجه أو حول العيون + تفتيح الحواجب",
+         "botox_eyes_desc": "علاج البوتوكس لتنعيم الخطوط الدقيقة والتجاعيد على الوجه أو حول العيون، مع تفتيح الحواجب لمظهر منعش.",
+         "Botox for sweating": "بوتوكس للتعرق",
+         "botox_sweat_desc": "حقن بوتوكس طبية لتقليل التعرق المفرط (فرط التعرق) في المناطق المستهدفة لنتائج طويلة الأمد.",
+         "Cold Peeling": "تقشير بارد",
+         "peeling_desc": "علاج تجديد البشرة لطيف وغير جراحي يقشر خلايا الجلد الميتة، ينقي المسام ويحسن ملمس البشرة دون تهيج. مثالي للبشرة الحساسة.",
+         "Lip Lightening or Eyebrow Bleaching": "تفتيح الشفاه أو تفتيح الحواجب",
+         "lip_desc": "علاج آمن وفعال لتفتيح تصبغ الشفاه أو تفتيح الحواجب لمظهر طبيعي ومنعش. مثالي لتعزيز ملامح الوجه وتحقيق لون بشرة متجانس.",
+         "Face & Eyebrow Bleaching": "تفتيح الوجه والحواجب",
+         "face_eyebrow_desc": "علاج متخصص لتفتيح تصبغ الوجه وتعزيز لون الحواجب لمظهر أكثر إشراقًا. مثالي لتحقيق بشرة أكثر إشراقًا وحواجب محددة جيدًا.",
+         "Face & Eyebrow Bleaching + Deep Skin Cleansing": "تفتيح الوجه والحواجب + تنظيف عميق للبشرة",
+         "face_cleansing_desc": "علاج شامل يجمع بين تفتيح الوجه والحواجب وتنظيف عميق للبشرة لإزالة الشوائب، تفتيح البشرة، وتعزيز صحة البشرة العامة. مثالي لمظهر منعش ومتجدد.",
+         "Face & Eyebrow Bleaching + Deep Skin Cleansing + Carbon Laser": "تفتيح الوجه والحواجب + تنظيف عميق للبشرة + ليزر الكربون",
+         "carbon_laser_desc": "باقة عناية كاملة بالبشرة تشمل تفتيح الوجه والحواجب، تنظيف عميق للبشرة، وعلاج ليزر الكربون لتنظيف شامل، بشرة مضيئة، وتحسين ملمس البشرة. مثالي لتحقيق مظهر مشرق وشاب.",
+         "Scar cutting session with classic plasma With dermapen": "جلسة قطع ندبات مع بلازما كلاسيكية باستخدام قلم الديرما",
+         "scar_desc": "علاج متخصص يجمع بين قطع الندبات وعلاج البلازما الكلاسيكي باستخدام قلم الديرما لتقليل الندبات وتجديد البشرة بشكل فعال. مثالي لتحسين ملمس البشرة وتقليل ظهور الندبات.",
+         "Fractional session for face": "جلسة فراكشنال للوجه",
+         "fractional_desc": "علاج ليزر فراكشنال مصمم لتحسين ملمس البشرة، تقليل التجاعيد، وتحفيز إنتاج الكولاجين لمظهر أكثر شبابًا. مثالي لمعالجة الخطوط الدقيقة وعدم تجانس لون البشرة.",
+         "Fractional session for face + plasma": "جلسة فراكشنال للوجه + بلازما",
+         "fractional_plasma_desc": "علاج مركب يشمل علاج ليزر فراكشنال وتطبيق البلازما لتعزيز تجديد البشرة، تحسين الملمس، وتقليل علامات الشيخوخة. مثالي لتحقيق بشرة أكثر نعومة وإشراقًا.",
+         "Plasma session for hair + 3 mesotherapy for hair": "جلسة بلازما للشعر + 3 جلسات ميزوثيرابي للشعر",
+         "plasma_hair_desc": "علاج متخصص يجمع بين علاج البلازما لتجديد الشعر مع ثلاث جلسات ميزوثيرابي لتعزيز نمو الشعر وتحسين صحة فروة الرأس. مثالي لمعالجة تساقط الشعر وتعزيز شعر أكثر كثافة وصحة.",
+         "Face, Armpit or bikini laser session with touch-ups": "جلسة ليزر للوجه، الإبط أو البيكيني مع لمسات نهائية",
+         "laser_session_desc": "جلسة إزالة شعر بالليزر للوجه، الإبطين أو منطقة البيكيني، بما في ذلك لمسات نهائية لنتائج مثالية. مثالي لتحقيق بشرة ناعمة وخالية من الشعر.",
+         "Full body laser session with touch-ups and free deep skin cleansing": "جلسة ليزر لكامل الجسم مع لمسات نهائية وتنظيف عميق مجاني للبشرة",
+         "full_body_desc": "جلسة شاملة لإزالة شعر بالليزر لكامل الجسم، بما في ذلك لمسات نهائية وعلاج تنظيف عميق مجاني للبشرة. مثالي لتحقيق بشرة ناعمة في جميع أنحاء الجسم.",
+         "5 full body laser session with touch-ups + face & eyebrow bleaching + deep skin cleansing": "5 جلسات ليزر لكامل الجسم مع لمسات نهائية + تفتيح الوجه والحواجب + تنظيف عميق للبشرة",
+         "five_session_desc": "باقة تشمل خمس جلسات إزالة شعر بالليزر لكامل الجسم مع لمسات نهائية، بالإضافة إلى تفتيح الوجه والحواجب وتنظيف عميق للبشرة لتجربة عناية كاملة بالبشرة. مثالي لتحقيق بشرة ناعمة ومظهر منعش.",
+         "Classic plasma injection session for face or hair with Dermapen": "جلسة حقن بلازما كلاسيكية للوجه أو الشعر مع قلم الديرما",
+         "plasma_injection_desc": "علاج مجدد يجمع بين حقن البلازما الكلاسيكية للوجه أو الشعر مع علاج قلم الديرما لنتائج محسنة. مثالي لتحسين ملمس البشرة وتعزيز نمو الشعر.",
+         
+         // Vitamin Packages
+         "Vitamin D + Vitamin B12": "فيتامين د + فيتامين ب12",
+         "vitamin_db12_desc": "يعزز الطاقة، المناعة، وصحة العظام مع فيتامين د وب12 الأساسيين.",
+         "Vitamin D": "فيتامين د",
+         "vitamin_d_desc": "يدعم العظام القوية، المناعة، والمزاج مع فيتامين د.",
+         "Vitamin B12": "فيتامين ب12",
+         "vitamin_b12_desc": "يعزز الطاقة، وظائف الدماغ، وإنتاج خلايا الدم الحمراء."
+
+
 
     }
   }
@@ -791,3 +1079,29 @@ i18n
   });
 
 export default i18n;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

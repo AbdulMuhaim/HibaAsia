@@ -79,10 +79,11 @@ const MainLayout = ({ children }) => {
   const [isPopupOpen, setIsPopupOpen] = useState(false);
 
   useEffect(() => {
-    // Check if the current page is NOT the home page
-    if (location.pathname !== "/") {
-      // Show the popup on every page change except the home page
+    // Check if the current page is the offers&packages page
+    if (location.pathname === "/offers&packages") {
       setIsPopupOpen(true);
+    } else {
+      setIsPopupOpen(false);
     }
   }, [location]); // Trigger this effect whenever the route changes
 

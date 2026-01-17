@@ -80,9 +80,9 @@ function OtherBusiness() {
                   alt={card.title}
                 />
 
-                <div className="flex flex-col ml-3 ">
+                <div className="flex flex-col ml-3 mr-3">
                   <p className="text-sm sm:text-base font-semibold md:text-md  text-center ">
-                    {card.title}
+                    {t(card.title)}
                   </p>
                 </div>
               </div>

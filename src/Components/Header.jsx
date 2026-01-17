@@ -98,7 +98,7 @@ function Header() {
     },
     {
       name: "Other Business",
-      url: "otherbusiness"
+      url: "otherbusiness",
     },
   ];
 
@@ -119,7 +119,8 @@ function Header() {
         {/* Contact buttons */}
         <div className="flex sm:flex-row mx-5 py-2 my-5 md:my-0 md:justify-normal ">
           <a
-            className={`sm:flex items-center hidden gap-2 border-gray-400 href="tel:+9660545961777 ${
+            href="tel:+9660545961777"
+            className={`sm:flex items-center hidden gap-2 border-gray-400 ${
               isArabic ? "border-l pl-9" : "border-r border-black pr-9"
             }`}
           >
@@ -144,8 +145,9 @@ function Header() {
             </div>
           </a>
           <a
-            className={`sm:flex items-center hidden px-9 border-gray-400 gap-2 href="mailto:info@hibaasia.care ${
-              isArabic ? "border-l  " : "border-r border-black"
+            href="mailto:info@hibaasia.care"
+            className={`sm:flex items-center hidden px-9 border-gray-400 gap-2 ${
+              isArabic ? "border-l" : "border-r border-black"
             }`}
           >
             <button className="bg-white text-black border-[#1e478e] border-opacity-80 border-2 p-3 xl:text-2xl rounded-full font-bold transition duration-300 transform">
@@ -153,7 +155,7 @@ function Header() {
             </button>
             <div>
               <p
-                className=" opacity-60 text-xs mb-1 font-medium"
+                className="opacity-60 text-xs mb-1 font-medium"
                 style={{ letterSpacing: "0.03rem", wordSpacing: "0.05rem" }}
               >
                 {t("mail")}
@@ -215,7 +217,6 @@ function Header() {
         <SocialMedias />
         <ScrollToTop />
 
-
         {location.pathname === "/" ? (
           ""
         ) : (
@@ -246,7 +247,6 @@ function Header() {
 
         {/* Menu list for desktop and mobile menu options */}
 
-
         {!mobileMenu && (
           <div className="w-[780px] hidden lg:flex justify-center items-center mx-2 h-full">
             {headerMenuOptions.map((option, index) => (
@@ -264,28 +264,25 @@ function Header() {
             ))}
           </div>
         )}
-
-        
       </div>
 
       {mobileMenu && (
-          <div className="w-full  flex flex-col items-center px-4 bg-[#1e478e] ">
-            {headerMenuOptions.map((option, index) => (
-              <h1
-                key={index}
-                onClick={() => {
-                  navigate(option.url);
+        <div className="w-full  flex flex-col items-center px-4 bg-[#1e478e] ">
+          {headerMenuOptions.map((option, index) => (
+            <h1
+              key={index}
+              onClick={() => {
+                navigate(option.url);
 
-                  setMobileMenu(false);
-                }}
-                className="bg-[#1e478e] w-full text-center hover:bg-white hover:text-[#1e478e] text-white border-slate-500 border-y president-message cursor-pointer duration-300 py-3"
-              >
-                {t(option.name)}
-              </h1>
-            ))}
-          </div>
-        )}
-      
+                setMobileMenu(false);
+              }}
+              className="bg-[#1e478e] w-full text-center hover:bg-white hover:text-[#1e478e] text-white border-slate-500 border-y president-message cursor-pointer duration-300 py-3"
+            >
+              {t(option.name)}
+            </h1>
+          ))}
+        </div>
+      )}
 
       {isScrolled && (
         <div
