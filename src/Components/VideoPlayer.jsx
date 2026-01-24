@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import { useState, useRef } from "react";
 import video from "../assets/132778853_778113649719337_6473248478797310844_n.mp4";
 import headerImage from "../assets/smiling Doctor.jpg";
 

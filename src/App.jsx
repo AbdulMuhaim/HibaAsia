@@ -1,4 +1,5 @@
 import "./App.css";
+import PropTypes from "prop-types";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import Home from "./pages/Home";
 import Vision from "./pages/Vision";
@@ -16,6 +17,8 @@ import Dental from "./pages/Dental";
 import Xray from "./pages/Xray";
 import Layout from "./Components/Layout";
 import Internal from "./pages/Internal";
+import StructuredData from "./Components/StructuredData";
+
 import Ophtalmology from "./pages/Ophtalmology";
 import Laboratory from "./pages/Laboratory";
 import Ultrasound from "./pages/Ultrasound";
@@ -36,6 +39,7 @@ import HealthCheckupPage from "./Components/Offers&Packages";
 const App = () => {
   return (
     <BrowserRouter>
+      <StructuredData />
       <MainLayout>
         <Routes>
           <Route element={<Layout />}>
@@ -107,6 +111,10 @@ const MainLayout = ({ children }) => {
       </div>
     </div>
   );
+};
+
+MainLayout.propTypes = {
+  children: PropTypes.node.isRequired,
 };
 
 export default App;

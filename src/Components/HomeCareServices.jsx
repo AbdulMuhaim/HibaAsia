@@ -1,4 +1,3 @@
-import React from "react";
 import serviceImage from "../assets/Screenshot 2025-03-09 202715.png";
 import headerImage from "../assets/Screenshot_2025-03-09_204142-removebg-preview.png";
 import hibaAsiaLogo from "../assets/Screenshot 2025-03-10 211843.png";
@@ -16,7 +15,7 @@ const HomeCareServices = () => {
       <div className="text-center mb-20 ">
         <div className="bg-gradient-to-t from-[#1c648f] to-[#02999c] text-white py-10">
           <div className="w-full flex justify-center items-center">
-            <img src={headerImage}  alt="" />
+            <img src={headerImage} alt="" />
           </div>
           <h1 className="text-6xl font-bold mb-4 font-Roboto">
             رعاية طبية مذهبة في المنزل
@@ -47,8 +46,8 @@ const HomeCareServices = () => {
 
       <div className="grid grid-cols-1 p-8 md:grid-cols-2 gap-8">
         <div className="bg-gray-50 p-6 rounded-lg shadow-sm">
-        <ul className="custom-list-arabic space-y-2">
-        <li>زيارة الطبيب</li>
+          <ul className="custom-list-arabic space-y-2">
+            <li>زيارة الطبيب</li>
             <li>سحب عينات الدم</li>
             <li>جلسات العالم الطبيعي</li>
             <li>توصيل الذويلة ومفتاحات رعاية المرضى</li>
@@ -60,8 +59,8 @@ const HomeCareServices = () => {
         </div>
 
         <div className="bg-gray-50 p-6 rounded-lg shadow-sm">
-        <ul className="custom-list-arabic space-y-2">
-        <li>الحقن العضلية وتحت الجلد</li>
+          <ul className="custom-list-arabic space-y-2">
+            <li>الحقن العضلية وتحت الجلد</li>
             <li>إزالة الضرر وإزالة المشبك</li>
             <li>إزالة أنبوب (بار) / ادخل</li>
             <li>غسل المشتقة</li>
@@ -96,8 +95,8 @@ const HomeCareServices = () => {
 
       <div className="grid grid-cols-1 p-8 md:grid-cols-2 gap-8">
         <div className="bg-gray-50 p-6 rounded-lg shadow-sm">
-        <ul className="custom-list space-y-2">
-        <li>Doctor Visit</li>
+          <ul className="custom-list space-y-2">
+            <li>Doctor Visit</li>
             <li>Blood Sample Collection</li>
             <li>Physiotherapy Services</li>
             <li>Medicines & Patient Care Products Delivery</li>
@@ -110,8 +109,8 @@ const HomeCareServices = () => {
         </div>
 
         <div className="bg-gray-50 p-6 rounded-lg shadow-sm">
-        <ul className="custom-list space-y-2">
-        <li>IM Injections/Subcutaneous Injections</li>
+          <ul className="custom-list space-y-2">
+            <li>IM Injections/Subcutaneous Injections</li>
             <li>Suture Removal & Clip Removal</li>
             <li>Ryles Tube Insertion/Removal</li>
             <li>Bladder Wash</li>
@@ -131,11 +130,9 @@ const HomeCareServices = () => {
         </div>
       </div>
 
-
-<div className="w-full">
-  <img src={hibaAsiaLogo} alt="" />
-</div>
-
+      <div className="w-full">
+        <img src={hibaAsiaLogo} alt="" />
+      </div>
 
       {/* Contact Information with QR Codes */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8 text-center mb-5">
@@ -167,8 +164,8 @@ const HomeCareServices = () => {
           <p className="text-gray-600">ALWAZEERIYAH 054 596 1777</p>
         </div>
       </div>
-            {/* Custom CSS for Orange Dotted Bullets */}
-            <style jsx>{`
+      {/* Custom CSS for Orange Dotted Bullets */}
+      <style>{`
         /* General List Reset */
         .custom-list,
         .custom-list-arabic {

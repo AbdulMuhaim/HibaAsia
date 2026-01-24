@@ -1,6 +1,8 @@
 import contactImage from "../assets/vecteezy_black-letter-telephone-location-and-address-icons-print_6859994.jpg";
+import SEO from "../Components/SEO";
+
 import { useLocation, useNavigate } from "react-router-dom";
-import Map from "../Components/MapBox";
+
 import { CiLocationOn } from "react-icons/ci";
 import { PiPhoneCallLight } from "react-icons/pi";
 import { CiMail } from "react-icons/ci";
@@ -32,7 +34,11 @@ function Contact() {
 
   return (
     <div>
-      {" "}
+      <SEO
+        title={t("seo_contact_title")}
+        description={t("seo_contact_description")}
+        keywords={t("seo_contact_keywords")}
+      />{" "}
       <div
         className="flex items-center justify-center h-60"
         style={{

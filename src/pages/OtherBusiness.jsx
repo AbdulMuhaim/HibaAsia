@@ -1,7 +1,6 @@
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import headerBgImage from "../assets/jpeg-optimizer_business-concept-with-team-close-up.jpg";
 import image1 from "../assets/cleanwave-dish-soap-with-fresh-kitchen-items-clean-dishes_1264082-223105.avif";
-import image2 from "../assets/closeup-electronic-circuit-board-with-cpu-microchip-electronic-components-background_1387-743.jpg";
 import image3 from "../assets/photo-automobile-production-line-welding-car-body-modern-car-assembly-plant-auto-industry-interior-hightech-factory-modern-production_645730-185.jpg";
 import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -36,9 +35,10 @@ function OtherBusiness() {
       title: "Hannawi Ladies Dress Shop",
     },
     {
-      image:"https://images.unsplash.com/photo-1616147147027-60d49d3582c4?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      title: "Hannawi Thobes"
-    }
+      image:
+        "https://images.unsplash.com/photo-1616147147027-60d49d3582c4?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      title: "Hannawi Thobes",
+    },
   ];
 
   return (

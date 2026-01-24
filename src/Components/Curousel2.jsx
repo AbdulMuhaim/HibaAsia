@@ -6,23 +6,9 @@ import Image3 from "../assets/image3.jpg";
 import Image4 from "../assets/image4.jpg";
 import Image5 from "../assets/image5.jpg";
 import Image6 from "../assets/image6.jpg";
-import whatsappLogo from "../assets/WhatsApp.svg.png";
-import { FaFacebook, FaTwitter } from "react-icons/fa";
-import { RiInstagramFill } from "react-icons/ri";
-
-
-
 
 function Curousel2() {
   const [currentSlide, setCurrentSlide] = useState(0);
-
-  const socialMediaItems = [
-    { icon: FaFacebook, label: "Facebook", top: "top-48" },
-    { icon: RiInstagramFill, label: "Instagram", top: "top-60" },
-    { icon: FaTwitter, label: "Twitter", top: "top-72" },
-  ];
-
-
 
   const images = [Image1, Image2, Image3, Image4, Image5, Image6];
   const texts = [
@@ -80,10 +66,6 @@ function Curousel2() {
               </div>
             ))}
           </Carousel>
-
-
-
-
         </div>
       </div>
     </div>
@@ -92,10 +74,8 @@ function Curousel2() {
 
 export default Curousel2;
 
-
-
 // {images.map((image, index) => (
-        
+
 //   <div key={index} className="relative inline-block max-w-none mx-auto">
 //   <img src={image} className="h-full object-cover" alt="" />
 //         {/* <div className="absolute bottom-16 flex justify-center items-center left-24">

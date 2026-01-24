@@ -1,8 +1,8 @@
-import img from "../assets/physician-holding-otoscope-ear-consultation-patient-checkup-visit-woman-doctor-using-otology-instrument-examine-infection-give-medical-advice-senior-man.jpg";
 import headerBgImage from "../assets/jpeg-optimizer_medical-banner-with-doctor-holding-stethoscope.jpg";
 import { useNavigate } from "react-router-dom";
 import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
+import SEO from "../Components/SEO";
 import Xray from "./Xray";
 import Ultrasound from "./Ultrasound";
 import Pharmacy from "./Pharmacy";
@@ -15,10 +15,16 @@ function Services() {
 
   const headerImage = `url(${headerBgImage}), linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5))`;
   const { t } = useTranslation();
-  const navigate = useNavigate()
+  const navigate = useNavigate();
 
   return (
     <div>
+      <SEO
+        title={t("seo_services_title")}
+        description={t("seo_services_description")}
+        keywords={t("seo_services_keywords")}
+      />
+
       <div
         className="flex items-center justify-center h-60"
         style={{
@@ -47,7 +53,6 @@ function Services() {
       <Ultrasound />
 
       <Pharmacy />
-
     </div>
   );
 }

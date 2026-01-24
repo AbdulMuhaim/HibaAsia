@@ -1,5 +1,5 @@
-import React from "react";
 import { useTranslation } from "react-i18next";
+import PropTypes from "prop-types";
 
 const DoctorCard = ({ doctor }) => {
   const { t } = useTranslation();
@@ -28,6 +28,14 @@ const DoctorCard = ({ doctor }) => {
       </div>
     </div>
   );
+};
+
+DoctorCard.propTypes = {
+  doctor: PropTypes.shape({
+    image: PropTypes.string.isRequired,
+    name: PropTypes.string.isRequired,
+    department: PropTypes.string.isRequired,
+  }).isRequired,
 };
 
 export default DoctorCard;

@@ -1,5 +1,4 @@
-import React, { useState } from "react";
-import tabbyImage from "../assets/pandora_payment_tabby.png";
+import { useState } from "react";
 import diabetes from "../assets/hand-holding-blood-glucose-meter-measuring-blood-sugar-background-is-stethoscope-chart-file-2-972x625.jpg";
 import digestive from "../assets/Week-1-Digestive-Issues-Among-Children.jpeg";
 import liver from "../assets/intro-1666128692.jpg";
@@ -7,16 +6,7 @@ import thyroid from "../assets/thyroid-conditions-hero-image.jpg";
 import gynec from "../assets/uLtoIrow0J4lRpCrGJ6AO2Qh4eKmNTZz65BKI1Cf.jpg";
 import hairfall from "../assets/womans-hand-grabs-missing-hair-brush-isolated-white-background-hair-that-has-fall.webp";
 import roaccutane from "../assets/DAILY_BLOG_BANNER_-_IMAGE_vaishnavi_5.webp";
-import teethCleaning from "../assets/ascent-dental-care-blog-header-46.jpg";
-import xray from "../assets/ccwellu-image-069.avif";
-import orthodontics from "../assets/Orthodontic2.jpg";
-import rootCanal from "../assets/5ea9be9e1dc3904f703bf1e4_rootcanal.jpg";
-import rootCanal2 from "../assets/shutterstock_1530279239-1-1024x682.webp";
-import porcelain from "../assets/dental-crowns-after2.jpg";
-import porcelain2 from "../assets/root-canal-com.jpg";
-import porcelain3 from "../assets/643e25fa0c6754817ec50aba_Root Canals.webp";
-import zincron from "../assets/tooth-bridge.jpg";
-import zincronRootCanal from "../assets/Dental-Crowns.jpg";
+
 import smile from "../assets/Gummy-smile-before-and-after-2.jpg";
 import aroundEye from "../assets/6410154796dd6d82f67127d6_Smooth skin with botox - blue eyes.jpg";
 import sweatness from "../assets/botox-units-hyperhidrosis-featured.webp";
@@ -345,8 +335,6 @@ const HealthCheckupPage = () => {
     selectedCategory === ""
       ? packagesData
       : packagesData.filter((section) => section.category === selectedCategory);
-
-
 
   return (
     <div className="flex justify-center mt-6">

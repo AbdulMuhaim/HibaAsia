@@ -1,4 +1,3 @@
-import React from "react";
 import laboratoryImg from "../assets/HibaDepartments/laboratory.png";
 import xrayImg from "../assets/HibaDepartments/xray.png";
 import ultrasoundImg from "../assets/HibaDepartments/ultrasound.png";

@@ -16,17 +16,16 @@ import Popup from "../Components/Popup";
 import DoctorsListInHome from "../Components/DoctorsListInHome";
 import president from "../assets/Founder-Chairman-1.jpg";
 import online from "../assets/001.png";
-import teleConsultation from "../assets/003.png";
 import homeCare from "../assets/002.png";
 import packages from "../assets/004.png";
 import Services from "../Components/Services";
 import img from "../assets/muh.jpg";
 import banner1 from "../assets/WhatsApp Image 2024-10-12 at 20.19.37_786c9348.jpg";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faQuoteLeft } from "@fortawesome/free-solid-svg-icons";
 import { IoMdClose } from "react-icons/io";
 import { IoIosCall } from "react-icons/io";
 import onlineImageURL from "../assets/WhatsApp Image 2025-03-15 at 14.08.36.jpeg";
+import SEO from "../Components/SEO";
+import PropTypes from "prop-types";
 
 const OnlineModal = ({ imageUrl, phoneNumber, isOpen, onClose }) => {
   if (!isOpen) return null;
@@ -76,20 +75,24 @@ const OnlineModal = ({ imageUrl, phoneNumber, isOpen, onClose }) => {
   );
 };
 
+OnlineModal.propTypes = {
+  imageUrl: PropTypes.string.isRequired,
+  phoneNumber: PropTypes.string.isRequired,
+  isOpen: PropTypes.bool.isRequired,
+  onClose: PropTypes.func.isRequired,
+};
+
 function Home() {
   const navigate = useNavigate();
   const { i18n, t } = useTranslation();
-  const presidentImage = `linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(${president})`;
   const presidentImage2 = `linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url(${img})`;
   const [modalOpen, setModalOpen] = useState(false);
-  const [selectedCard, setSelectedCard] = useState(null);
   const [isPopupOpen, setIsPopupOpen] = useState(false);
   const isArabic = i18n.language === "ar";
 
   const handleCardClick = (card) => {
     if (card.title === "card1Title") {
       // Online option
-      setSelectedCard(card);
       setModalOpen(true);
     } else if (card.link) {
       navigate(card.link);
@@ -170,6 +173,12 @@ function Home() {
 
   return (
     <>
+      <SEO
+        title={t("seo_home_title")}
+        description={t("seo_home_description")}
+        keywords={t("seo_home_keywords")}
+      />
+
       <div className="relative">
         <Popup
           isOpen={isPopupOpen}

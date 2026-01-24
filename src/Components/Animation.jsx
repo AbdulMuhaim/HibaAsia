@@ -1,11 +1,11 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import centerImage from "../assets/jpeg-optimizer_female-nurse-with-stethoscope-holding-heart.jpg"
-import firstImage from "../assets/jpeg-optimizer_team-doctors-meeting.jpg"
-import secondImage from "../assets/jpeg-optimizer_medium-shot-scientists-posing-together (1).jpg"
-import fourthImage from "../assets/jpeg-optimizer_medical-team-discussing-digital-tablet.jpg"
-import fifthImage from "../assets/jpeg-optimizer_close-up-team-health-workers.jpg"
+import centerImage from "../assets/jpeg-optimizer_female-nurse-with-stethoscope-holding-heart.jpg";
+import firstImage from "../assets/jpeg-optimizer_team-doctors-meeting.jpg";
+import secondImage from "../assets/jpeg-optimizer_medium-shot-scientists-posing-together (1).jpg";
+import fourthImage from "../assets/jpeg-optimizer_medical-team-discussing-digital-tablet.jpg";
+import fifthImage from "../assets/jpeg-optimizer_close-up-team-health-workers.jpg";
 
 const AnimatedSection = () => {
   gsap.registerPlugin(ScrollTrigger);
@@ -34,7 +34,7 @@ const AnimatedSection = () => {
     });
   }, []);
 
-  const handleImageEnter = (index) => {
+  const handleImageEnter = () => {
     const centerImageIndex = Math.floor(images.length / 2);
     gsap.to(imageRefs.current[centerImageIndex], {
       scaleX: 1.1,
@@ -56,7 +56,7 @@ const AnimatedSection = () => {
       }
     });
 
-    imgRef.current.forEach((img, i) => {
+    imgRef.current.forEach((img) => {
       gsap.to(img, {
         width: "250px", // Increase the width of images while scrolling down
         height: "150px",
@@ -118,9 +118,14 @@ const AnimatedSection = () => {
   return (
     <>
       <div className="hidden xl:flex static-button flex-col justify-center items-center text-center py-48 gap-2 px-4 md:px-8">
-        <h1 className="text-4xl md:text-6xl lg:text-8xl font-semibold text-[#1e478e]">We're a</h1>
+        <h1 className="text-4xl md:text-6xl lg:text-8xl font-semibold text-[#1e478e]">
+          We&apos;re a
+        </h1>
         <div className="flex relative justify-center items-center gap-2">
-          <div className="image-gallery absolute left-0 -right-28 inline-flex -space-x-10" ref={centerImageRef}>
+          <div
+            className="image-gallery absolute left-0 -right-28 inline-flex -space-x-10"
+            ref={centerImageRef}
+          >
             {images.map((image, index) => (
               <div
                 key={index}
@@ -141,9 +146,13 @@ const AnimatedSection = () => {
             wellness &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
           </h2>
           <div className="flex justify-center items-center bg-gray-200"></div>
-          <h2 className="text-4xl md:text-6xl lg:text-8xl text-[#00977b] font-semibold">driven</h2>
+          <h2 className="text-4xl md:text-6xl lg:text-8xl text-[#00977b] font-semibold">
+            driven
+          </h2>
         </div>
-        <h2 className="text-4xl md:text-6xl lg:text-8xl font-semibold text-[#1e478e]">dedicated crew!</h2>
+        <h2 className="text-4xl md:text-6xl lg:text-8xl font-semibold text-[#1e478e]">
+          dedicated crew!
+        </h2>
       </div>
     </>
   );

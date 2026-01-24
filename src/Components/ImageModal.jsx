@@ -1,6 +1,7 @@
-import { useState } from 'react';
-import { IoMdClose } from 'react-icons/io';
-import { IoIosCall } from 'react-icons/io';
+import { useState } from "react";
+import { IoMdClose } from "react-icons/io";
+import { IoIosCall } from "react-icons/io";
+import PropTypes from "prop-types";
 
 const ImageModal = ({ imageUrl, phoneNumber }) => {
   const [isOpen, setIsOpen] = useState(false);
@@ -13,13 +14,13 @@ const ImageModal = ({ imageUrl, phoneNumber }) => {
     <>
       {/* Image thumbnail that opens the modal */}
       <div className="relative cursor-pointer" onClick={toggleModal}>
-        <img 
-          src={imageUrl} 
-          alt="Click to enlarge" 
+        <img
+          src={imageUrl}
+          alt="Click to enlarge"
           className="w-full h-auto rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300"
         />
         <div className="absolute bottom-4 right-4">
-          <button 
+          <button
             onClick={(e) => {
               e.stopPropagation();
               window.location.href = `tel:${phoneNumber}`;
@@ -42,7 +43,7 @@ const ImageModal = ({ imageUrl, phoneNumber }) => {
             >
               <IoMdClose className="text-3xl" />
             </button>
-            
+
             {/* Image container */}
             <div className="relative h-full w-full bg-white rounded-lg overflow-hidden">
               <img
@@ -50,7 +51,7 @@ const ImageModal = ({ imageUrl, phoneNumber }) => {
                 alt="Enlarged view"
                 className="w-full h-full object-contain max-h-[80vh]"
               />
-              
+
               {/* Call Now button */}
               <div className="absolute bottom-6 right-6">
                 <a
@@ -67,6 +68,11 @@ const ImageModal = ({ imageUrl, phoneNumber }) => {
       )}
     </>
   );
+};
+
+ImageModal.propTypes = {
+  imageUrl: PropTypes.string.isRequired,
+  phoneNumber: PropTypes.string.isRequired,
 };
 
 export default ImageModal;

@@ -3,7 +3,6 @@ import "tailwindcss/tailwind.css";
 import headerImage from "../assets/WhatsApp_Image_2024-05-14_at_23.42.18-removebg-preview.png";
 import Curousel from "../Components/Curoussel";
 import { useTranslation } from "react-i18next";
-import border from "../assets/Ornamental vector Hiba2.png";
 import { useNavigate } from "react-router-dom";
 
 // import bgImage from "../assets/6027f7bf18f4aaf02e671e7a7b357289 - Copy.jpg"
@@ -41,16 +40,28 @@ const ResponsivePage = () => {
                 <button className="cursor-default font-semibold">
                   {t("serviceSpan")}
                 </button>
-                <button onClick={() => handleBranchClick("AL WAZEERIYAH")} className="border-2 text-xs rounded-3xl px-2 md:px-3 lg:px-5 py-1 md:py-2 hover:bg-white hover:text-[#1e478e] transition duration-300 ease-in-out">
+                <button
+                  onClick={() => handleBranchClick("AL WAZEERIYAH")}
+                  className="border-2 text-xs rounded-3xl px-2 md:px-3 lg:px-5 py-1 md:py-2 hover:bg-white hover:text-[#1e478e] transition duration-300 ease-in-out"
+                >
                   {t("AL WAZEERIYAH")}
                 </button>
-                <button onClick={() => handleBranchClick("AL ZAHRA")} className="border-2 text-xs rounded-3xl px-2 md:px-3 lg:px-5 py-1 md:py-2 hover:bg-white hover:text-[#1e478e] transition duration-300 ease-in-out">
+                <button
+                  onClick={() => handleBranchClick("AL ZAHRA")}
+                  className="border-2 text-xs rounded-3xl px-2 md:px-3 lg:px-5 py-1 md:py-2 hover:bg-white hover:text-[#1e478e] transition duration-300 ease-in-out"
+                >
                   {t("AL ZAHRA")}
                 </button>
-                <button onClick={() => handleBranchClick("AL SANABEL")} className="border-2 text-xs rounded-3xl px-2 md:px-3 lg:px-5 py-1 md:py-2 hover:bg-white hover:text-[#1e478e] transition duration-300 ease-in-out">
+                <button
+                  onClick={() => handleBranchClick("AL SANABEL")}
+                  className="border-2 text-xs rounded-3xl px-2 md:px-3 lg:px-5 py-1 md:py-2 hover:bg-white hover:text-[#1e478e] transition duration-300 ease-in-out"
+                >
                   {t("AL SANABEL")}
                 </button>
-                <button onClick={() => handleBranchClick("AL BAWADI")} className="border-2 text-xs rounded-3xl px-2 md:px-3 lg:px-5 py-1 md:py-2 hover:bg-white hover:text-[#1e478e] transition duration-300 ease-in-out">
+                <button
+                  onClick={() => handleBranchClick("AL BAWADI")}
+                  className="border-2 text-xs rounded-3xl px-2 md:px-3 lg:px-5 py-1 md:py-2 hover:bg-white hover:text-[#1e478e] transition duration-300 ease-in-out"
+                >
                   {t("AL BAWADI")}
                 </button>
               </div>
