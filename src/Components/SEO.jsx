@@ -2,14 +2,14 @@ import { Helmet } from "react-helmet-async";
 import { useTranslation } from "react-i18next";
 import PropTypes from "prop-types";
 
-const SEO = ({
+const SEO = function SEO({
   title,
   description,
   keywords,
   ogImage,
   ogType,
   canonicalUrl,
-}) => {
+}) {
   const { i18n } = useTranslation();
   const currentLang = i18n.language || "en";
   const siteName = "Hiba Asia Healthcare Group";
@@ -36,7 +36,7 @@ const SEO = ({
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
-      {ogImage && <meta name="twitter:image" content={ogImage} />}
+      {ogImage && <meta property="og:image" content={ogImage} />}
     </Helmet>
   );
 };

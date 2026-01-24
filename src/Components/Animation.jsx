@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useCallback } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import centerImage from "../assets/jpeg-optimizer_female-nurse-with-stethoscope-holding-heart.jpg";
@@ -32,58 +32,7 @@ const AnimatedSection = () => {
         onLeaveBack: () => handleImageLeave(index),
       });
     });
-  }, []);
-
-  const handleImageEnter = () => {
-    const centerImageIndex = Math.floor(images.length / 2);
-    gsap.to(imageRefs.current[centerImageIndex], {
-      scaleX: 1.1,
-      scaleY: 0.8,
-      rotate: 4,
-      zIndex: images.length - centerImageIndex,
-      duration: 1,
-    });
-
-    imageRefs.current.forEach((imageRef, i) => {
-      if (i !== centerImageIndex) {
-        gsap.to(imageRef, {
-          x: getImageXPosition(i),
-          y: getImageYPosition(i),
-          scaleX: 1,
-          zIndex: images.length - i,
-          duration: 2,
-        });
-      }
-    });
-
-    imgRef.current.forEach((img) => {
-      gsap.to(img, {
-        width: "250px", // Increase the width of images while scrolling down
-        height: "150px",
-        duration: 2,
-      });
-    });
-  };
-
-  const handleImageLeave = () => {
-    imageRefs.current.forEach((imageRef, index) => {
-      gsap.to(imageRef, {
-        x: 0,
-        y: 0,
-        scale: 1,
-        zIndex: images.length - index,
-        duration: 2,
-      });
-    });
-
-    imgRef.current.forEach((img) => {
-      gsap.to(img, {
-        width: "80px", // Reset to the specified width when scrolling up
-        height: "80px",
-        duration: 2,
-      });
-    });
-  };
+  }, [handleImageEnter, handleImageLeave]);
 
   const getImageXPosition = (index) => {
     switch (index) {
@@ -114,6 +63,57 @@ const AnimatedSection = () => {
         return 0;
     }
   };
+
+  const handleImageEnter = useCallback(() => {
+    const centerImageIndex = Math.floor(images.length / 2);
+    gsap.to(imageRefs.current[centerImageIndex], {
+      scaleX: 1.1,
+      scaleY: 0.8,
+      rotate: 4,
+      zIndex: images.length - centerImageIndex,
+      duration: 1,
+    });
+
+    imageRefs.current.forEach((imageRef, i) => {
+      if (i !== centerImageIndex) {
+        gsap.to(imageRef, {
+          x: getImageXPosition(i),
+          y: getImageYPosition(i),
+          scaleX: 1,
+          zIndex: images.length - i,
+          duration: 2,
+        });
+      }
+    });
+
+    imgRef.current.forEach((img) => {
+      gsap.to(img, {
+        width: "250px", // Increase the width of images while scrolling down
+        height: "150px",
+        duration: 2,
+      });
+    });
+  }, [images.length]);
+
+  const handleImageLeave = useCallback(() => {
+    imageRefs.current.forEach((imageRef, index) => {
+      gsap.to(imageRef, {
+        x: 0,
+        y: 0,
+        scale: 1,
+        zIndex: images.length - index,
+        duration: 2,
+      });
+    });
+
+    imgRef.current.forEach((img) => {
+      gsap.to(img, {
+        width: "80px", // Reset to the specified width when scrolling up
+        height: "80px",
+        duration: 2,
+      });
+    });
+  }, [images.length]);
 
   return (
     <>

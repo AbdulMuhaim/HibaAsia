@@ -7,7 +7,7 @@ import { CiLocationOn } from "react-icons/ci";
 import { PiPhoneCallLight } from "react-icons/pi";
 import { CiMail } from "react-icons/ci";
 import { useTranslation } from "react-i18next";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useMemo } from "react";
 
 function Contact() {
   const headerBgImage = `url(${contactImage}), linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5))`;
@@ -19,18 +19,27 @@ function Contact() {
 
   const location = useLocation();
   const branch = new URLSearchParams(location.search).get("branch");
-  const branchRefs = {
-    "AL WAZEERIYAH": useRef(null),
-    "AL SANABEL": useRef(null),
-    "AL ZAHRA": useRef(null),
-    "AL BAWADI": useRef(null),
-  };
+
+  const wazeeriyahRef = useRef(null);
+  const sanabelRef = useRef(null);
+  const zahraRef = useRef(null);
+  const bawadiRef = useRef(null);
+
+  const branchRefs = useMemo(
+    () => ({
+      "AL WAZEERIYAH": wazeeriyahRef,
+      "AL SANABEL": sanabelRef,
+      "AL ZAHRA": zahraRef,
+      "AL BAWADI": bawadiRef,
+    }),
+    [],
+  );
 
   useEffect(() => {
     if (branch && branchRefs[branch]?.current) {
       branchRefs[branch].current.scrollIntoView({ behavior: "smooth" });
     }
-  }, [branch]);
+  }, [branch, branchRefs]);
 
   return (
     <div>
